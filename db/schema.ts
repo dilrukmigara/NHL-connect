@@ -1,0 +1,3 @@
+import {sqliteTable,text,integer} from 'drizzle-orm/sqlite-core'
+export const workers=sqliteTable('workers',{id:text('id').primaryKey(),name:text('name').notNull(),phone:text('phone').notNull(),areas:text('areas').notNull(),jobs:text('jobs').notNull(),bio:text('bio').notNull(),status:text('status').notNull(),extra:text("extra"),created:integer('created').notNull()})
+export const reviews=sqliteTable('reviews',{id:text('id').primaryKey(),worker:text('worker').notNull(),author:text('author').notNull(),rating:integer('rating').notNull(),body:text('body').notNull(),status:text('status').notNull(),created:integer('created').notNull()})
